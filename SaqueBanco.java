@@ -6,7 +6,8 @@ public class SaqueBanco {
 
 	public static void main(String[] args) {
 		Scanner ler = new Scanner(System.in);
-		double saldoTotal = 1000, saque, total;
+		double saque, total;
+		final double saldoTotal = 1000;
 		String usuario, cpf, senha;
 
 		System.out.println("Bem vindo ao caixa eletrônico!");
